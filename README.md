@@ -1,6 +1,6 @@
 # Territorio BI
 
-Proyecto de inteligencia territorial para explorar dónde estudiar la apertura de una farmacia en Tlaxcala. Los resultados son indicios para investigación comercial, no estimaciones de rentabilidad.
+Proyecto de inteligencia territorial para explorar dónde estudiar la apertura de una farmacia en Tlaxcala. Al ser un proyecto, los resultados son con fines educativos y no representan estimaciones de rentabilidad.
 
 ## Exploración inicial
 
